@@ -4,7 +4,8 @@
 
 ## 참고 자료
 1. DEVIEW 사이트
-![Deview](images/Oauth_Deview.PNG)
+
+![Deview](images/Oauth_Deview.png)
 
 
 ## 자세한 내용
