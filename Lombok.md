@@ -37,3 +37,22 @@ Intellij에서 Lombok을 사용하려면 Lombok plugin을 설치해야 한다.
 4. Annotation Processing 활성화
 
    ![lombok-3](images/lombok-3.png)
+
+### Eclipse Lombok 설치
+
+Eclipse에서 Lombok을 사용하려면 Lombok plugin을 설치해야 한다.
+
+1. [다운로드](https://projectlombok.org/download)에서 최신 버전을 다운받는다.
+
+2. 명령어창(cmd + r)에 java -jar lombok.jar 입력
+
+    ![lombok-4](images/lombok_install_1.png)
+
+3. installer 화면이 나오면
+- Specify location... 을 클릭
+
+    ![lombok-5](images/lombok_install.png)
+
+- eclipse 폴더에서 실행 파일 선택
+
+- Install / Update 클릭
